@@ -1,3 +1,3 @@
-[Установка](Установка)
+1. [Установка](Установка)
 
-[Изменение сущностей sonataAdminBundle](Изменение-сущностей-sonataAdminBundle)
+2. [Изменение сущностей sonataAdminBundle](Изменение-сущностей-sonataAdminBundle)
